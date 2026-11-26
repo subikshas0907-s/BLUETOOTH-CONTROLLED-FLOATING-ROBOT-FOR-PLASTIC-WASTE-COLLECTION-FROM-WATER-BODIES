@@ -1,0 +1,2 @@
+# BLUETOOTH-CONTROLLED-FLOATING-ROBOT-FOR-PLASTIC-WASTE-COLLECTION-FROM-WATER-BODIES
+Developed a Bluetooth-controlled floating robot for collecting plastic waste from water bodies. The robot is controlled through a mobile phone using Bluetooth, enabling movement across water to collect floating waste. The project aims to reduce water pollution and improve my practical skills in embedded systems, motor control and electronics.
